@@ -1,0 +1,11 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/gitIntegration/platformProperties/2.1.0/schema.json",
+  "metadata": {
+    "type": "SemanticModel",
+    "displayName": "Dashboard_Executivo_Anderson"
+  },
+  "config": {
+    "version": "2.0",
+    "logicalId": "ec0deef7-6503-4871-b15b-d3f82695ab66"
+  }
+}

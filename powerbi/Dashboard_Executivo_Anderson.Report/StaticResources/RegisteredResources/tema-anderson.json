@@ -1,0 +1,24 @@
+{
+  "name": "tema-anderson.json",
+  "dataColors": [
+    "#22D3EE",
+    "#FACC15",
+    "#22C55E",
+    "#2563EB",
+    "#F59E0B",
+    "#94A3B8"
+  ],
+  "background": "#041226",
+  "foreground": "#FFFFFF",
+  "tableAccent": "#22D3EE",
+  "textClasses": {
+    "label": {
+      "fontFace": "Segoe UI",
+      "color": "#CBD5E1"
+    },
+    "title": {
+      "fontFace": "Segoe UI Semibold",
+      "color": "#FFFFFF"
+    }
+  }
+}

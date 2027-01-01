@@ -1,0 +1,26 @@
+table Categoria
+
+	measure 'Receita por categoria' = SUM(Categoria[Receita])
+		formatString: "US$" #,##0
+
+
+	column Categoria
+		dataType: string
+		sourceColumn: Categoria
+
+	column Receita
+		dataType: double
+		formatString: "US$" #,##0
+		sourceColumn: Receita
+
+	partition Categoria = m
+		mode: import
+		source =
+			let
+							Fonte = #table(type table [Categoria=text, Receita=number], {
+							{"Tecnologia", 836154.03},
+							{"Móveis", 741999.80},
+							{"Material de escritório", 719047.03}
+							})
+						in
+							Fonte

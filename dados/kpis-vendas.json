@@ -1,0 +1,121 @@
+{
+  "fonte": "Superstore Dataset (Kaggle) — vivek468/superstore-dataset-final",
+  "url": "https://www.kaggle.com/datasets/vivek468/superstore-dataset-final",
+  "linhas": 9994,
+  "periodo": [
+    "2014-01-03",
+    "2017-12-30"
+  ],
+  "receita_usd": 2297200.86,
+  "lucro_usd": 286397.02,
+  "margem": 0.124672,
+  "pedidos": 5009,
+  "ticket_medio_usd": 458.61,
+  "clientes": 793,
+  "receita_2017_usd": 733215.26,
+  "receita_2016_usd": 609205.6,
+  "crescimento_receita_2017_vs_2016": 0.20356,
+  "mensal_2017": [
+    {
+      "mes": "Jan",
+      "receita": 43971.37
+    },
+    {
+      "mes": "Fev",
+      "receita": 20301.13
+    },
+    {
+      "mes": "Mar",
+      "receita": 58872.35
+    },
+    {
+      "mes": "Abr",
+      "receita": 36521.54
+    },
+    {
+      "mes": "Mai",
+      "receita": 44261.11
+    },
+    {
+      "mes": "Jun",
+      "receita": 52981.73
+    },
+    {
+      "mes": "Jul",
+      "receita": 45264.42
+    },
+    {
+      "mes": "Ago",
+      "receita": 63120.89
+    },
+    {
+      "mes": "Set",
+      "receita": 87866.65
+    },
+    {
+      "mes": "Out",
+      "receita": 77776.92
+    },
+    {
+      "mes": "Nov",
+      "receita": 118447.82
+    },
+    {
+      "mes": "Dez",
+      "receita": 83829.32
+    }
+  ],
+  "segmento": [
+    {
+      "segmento": "Consumidor",
+      "receita": 1161401.34,
+      "participacao": 0.505572
+    },
+    {
+      "segmento": "Corporativo",
+      "receita": 706146.37,
+      "participacao": 0.307394
+    },
+    {
+      "segmento": "Home Office",
+      "receita": 429653.15,
+      "participacao": 0.187033
+    }
+  ],
+  "categoria": [
+    {
+      "categoria": "Tecnologia",
+      "receita": 836154.03
+    },
+    {
+      "categoria": "Móveis",
+      "receita": 741999.8
+    },
+    {
+      "categoria": "Material de escritório",
+      "receita": 719047.03
+    }
+  ],
+  "top_produtos": [
+    {
+      "produto": "Canon imageCLASS 2200 Advanced Copier",
+      "receita": 61599.82
+    },
+    {
+      "produto": "Fellowes PB500 Electric Punch Plastic Comb Binding Machine with Manual Bind",
+      "receita": 27453.38
+    },
+    {
+      "produto": "Cisco TelePresence System EX90 Videoconferencing Unit",
+      "receita": 22638.48
+    },
+    {
+      "produto": "HON 5400 Series Task Chairs for Big and Tall",
+      "receita": 21870.58
+    },
+    {
+      "produto": "GBC DocuBind TL300 Electric Binding System",
+      "receita": 19823.48
+    }
+  ]
+}
