@@ -159,6 +159,12 @@ Detalhes em [`docs/dicionario-de-indicadores.md`](docs/dicionario-de-indicadores
 
 ---
 
+## 🔗 Acesso ao Dashboard
+
+➡️ **[Abrir o dashboard publicado no Power BI](https://app.powerbi.com/view?r=eyJrIjoiM2U4YmEwNjgtYTY0ZC00ZjJlLTk4OWMtN2FlODI2MmJjN2UzIiwidCI6ImExNDk1MDI5LThjYjAtNGM3YS1hNWVjLWE3OTQ1NTRlODQzMCJ9)**
+
+---
+
 ## 🚀 Como abrir e publicar
 
 PBIP não entra pelo menu Importar do Power BI Service (que aceita PBIX). Rotas:
