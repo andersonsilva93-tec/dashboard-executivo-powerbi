@@ -21,6 +21,14 @@
 
 ---
 
+## 🎬 Funcionamento do dashboard
+
+![Funcionamento do Dashboard Executivo](images/funcionamento.gif)
+
+*Demonstração das 7 páginas: Capa, Visão geral, Vendas, Financeiro, Operações, Clientes e Produtos.*
+
+---
+
 ## 📌 Visão geral
 
 O **Dashboard Executivo** é um relatório em **Power BI** (projeto PBIP: relatório PBIR + modelo semântico TMDL), construído do zero sobre o **Superstore Dataset** do Kaggle, com **9.994 registros de vendas de 2014 a 2017**. A capa segue a identidade visual aprovada do autor — fundo azul-marinho escuro, ciano como cor-mãe, amarelo de destaque, foto de perto, logomarca original e botão **INICIAR só na capa**, levando à Visão geral.
