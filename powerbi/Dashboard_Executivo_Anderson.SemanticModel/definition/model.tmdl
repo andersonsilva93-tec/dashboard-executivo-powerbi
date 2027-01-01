@@ -3,8 +3,4 @@ model Model
 	defaultPowerBIDataSourceVersion: powerBI_V3
 	sourceQueryCulture: pt-BR
 
-ref table KPIs
-ref table Mensal
-ref table Segmento
-ref table Categoria
-ref table Produto
+ref table Vendas

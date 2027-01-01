@@ -25,7 +25,7 @@
 
 O **Dashboard Executivo** é um relatório em **Power BI** (projeto PBIP: relatório PBIR + modelo semântico TMDL), construído do zero sobre o **Superstore Dataset** do Kaggle, com **9.994 registros de vendas de 2014 a 2017**. A capa segue a identidade visual aprovada do autor — fundo azul-marinho escuro, ciano como cor-mãe, amarelo de destaque, foto de perto, logomarca original e botão **INICIAR só na capa**, levando à Visão geral.
 
-A Visão geral mantém o layout executivo: sidebar (Visão geral, Vendas, Financeiro, Operações, Clientes, Produtos) com filtros, 4 KPIs, receita ao longo do tempo, participação por segmento, receita por categoria e top produtos.
+São **7 páginas reais e funcionais**: Capa, Visão geral, Vendas, Financeiro, Operações, Clientes e Produtos. O menu lateral navega entre todas as seções (PageNavigation, com destaque da seção atual), o LinkedIn é clicável e os slicers **Período (ano), Região, Segmento e Categoria** são reais, sincronizados entre páginas, filtrando KPIs, gráficos e tabelas sobre a fato de vendas com 9.994 linhas.
 
 ![Visão geral do Dashboard Executivo](images/visao-geral.png)
 
@@ -94,19 +94,26 @@ dashboard-executivo-powerbi/
 
 - **Fonte:** [Superstore Dataset — Kaggle](https://www.kaggle.com/datasets/vivek468/superstore-dataset-final) (criador: Vivek Chowdhury; licença “Other”, descrição credita a Tableau, uso educacional)
 - Arquivo `Sample - Superstore.csv`: **9.994 linhas**, período **2014-01-03 a 2017-12-30**
-- Campos usados: Order ID/Date, Customer, Segment, Category, Product Name, Sales, Quantity, Discount, Profit
+- Campos usados: Order ID/Date, Ship Date/Mode, Customer ID/Name, Segment, City, State, Region, Category, Sub-Category, Product Name, Sales, Quantity, Discount, Profit
 - KPIs calculados da base e registrados em `dados/kpis-vendas.json` — nada inventado
 
 ### 2. Camada analítica — modelagem + DAX
 
-- Modelo semântico TMDL com tabelas de agregados: `KPIs`, `Mensal`, `Segmento`, `Categoria` e `Produto`
-- Agregados embutidos via Power Query `#table`, sem dependência de arquivo externo
+- Modelo semântico TMDL com tabela fato `Vendas` em granularidade de linha (**9.994 registros**), para os slicers filtrarem todos os visuais de verdade
+- Dados embutidos via Power Query `#table`, sem dependência de arquivo externo
+- 10 medidas DAX: Receita, Lucro, Margem %, Pedidos, Clientes, Ticket médio, Quantidade, Desconto médio, Tempo médio de envio e Receita por cliente
 - Validação com o validador oficial da Microsoft: **0 erros, 0 avisos**
 
 ### 3. Camada visual — dashboard
 
-- **Capa** com identidade aprovada e INICIAR → Visão geral
-- **Visão geral executiva**: 4 KPIs, receita no tempo, participação por segmento, receita por categoria e top produtos
+- **Capa** com identidade aprovada e INICIAR (só na capa) → Visão geral; LinkedIn clicável
+- **Visão geral**: Receita, Margem, Ticket médio, Pedidos; receita no tempo, participação por segmento, receita por categoria, top produtos
+- **Vendas**: receita/pedidos no tempo, receita por região e estado, detalhe por segmento
+- **Financeiro**: lucro, margem, desconto médio; receita vs lucro no tempo, lucro por categoria/subcategoria
+- **Operações**: pedidos e tempo médio de envio por modo de envio, pedidos por região
+- **Clientes**: clientes, receita por cliente, ticket por segmento, top clientes
+- **Produtos**: receita/lucro/quantidade por categoria e subcategoria, top produtos
+- **Navegação e filtros funcionais**: menu lateral clicável em todas as páginas internas; slicers de Período (ano), Região, Segmento e Categoria sincronizados entre páginas
 
 ---
 
@@ -140,7 +147,7 @@ Detalhes em [`docs/dicionario-de-indicadores.md`](docs/dicionario-de-indicadores
 
 PBIP não entra pelo menu Importar do Power BI Service (que aceita PBIX). Rotas:
 
-1. Abrir `powerbi/Dashboard_Executivo_Anderson.pbip` no **Power BI Desktop** → conferir Capa/Visão geral → **Publicar** no workspace oficial.
+1. Abrir `powerbi/Dashboard_Executivo_Anderson.pbip` no **Power BI Desktop** → conferir as 7 páginas → **Publicar** no workspace oficial.
 2. **Fabric Git / fabric-cicd** apontando para a pasta `powerbi/`.
 3. Para PBIX: abrir no Desktop → Salvar como `.pbix` → importar no Service.
 
@@ -166,7 +173,7 @@ PBIP não entra pelo menu Importar do Power BI Service (que aceita PBIX). Rotas:
 ## 🚀 Roadmap
 
 - [x] Publicar capturas/GIF da capa e da Visão geral em `images/`
-- [ ] Páginas internas de Vendas, Financeiro, Operações, Clientes e Produtos
+- [x] Páginas internas de Vendas, Financeiro, Operações, Clientes e Produtos, com navegação e slicers funcionais
 - [ ] Medidas DAX de inteligência de tempo sobre a série mensal completa
 
 ---

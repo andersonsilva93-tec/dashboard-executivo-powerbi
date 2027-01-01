@@ -42,13 +42,38 @@
           "type": "CustomTheme"
         },
         {
-          "name": "capa-animada",
+          "name": "capa-animada.gif",
           "path": "capa-animada.gif",
           "type": "Image"
         },
         {
-          "name": "visao-geral-fundo",
-          "path": "visao-geral-fundo.png",
+          "name": "fundo-ff92e8ea.png",
+          "path": "fundo-ff92e8ea.png",
+          "type": "Image"
+        },
+        {
+          "name": "fundo-385d3cdb.png",
+          "path": "fundo-385d3cdb.png",
+          "type": "Image"
+        },
+        {
+          "name": "fundo-f9514046.png",
+          "path": "fundo-f9514046.png",
+          "type": "Image"
+        },
+        {
+          "name": "fundo-32639177.png",
+          "path": "fundo-32639177.png",
+          "type": "Image"
+        },
+        {
+          "name": "fundo-a374d1e7.png",
+          "path": "fundo-a374d1e7.png",
+          "type": "Image"
+        },
+        {
+          "name": "fundo-d7227c5e.png",
+          "path": "fundo-d7227c5e.png",
           "type": "Image"
         }
       ]

@@ -14,7 +14,7 @@
               "name": {
                 "expr": {
                   "Literal": {
-                    "Value": "'visao-geral-fundo'"
+                    "Value": "'fundo-ff92e8ea.png'"
                   }
                 }
               },
@@ -23,7 +23,7 @@
                   "ResourcePackageItem": {
                     "PackageName": "RegisteredResources",
                     "PackageType": 1,
-                    "ItemName": "visao-geral-fundo"
+                    "ItemName": "fundo-ff92e8ea.png"
                   }
                 }
               },
