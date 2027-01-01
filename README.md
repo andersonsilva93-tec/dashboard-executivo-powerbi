@@ -29,6 +29,14 @@ São **7 páginas reais e funcionais**: Capa, Visão geral, Vendas, Financeiro, 
 
 ![Visão geral do Dashboard Executivo](images/visao-geral.png)
 
+| Vendas | Financeiro |
+|---|---|
+| ![Página Vendas](images/vendas.png) | ![Página Financeiro](images/financeiro.png) |
+| **Operações** | **Clientes** |
+| ![Página Operações](images/operacoes.png) | ![Página Clientes](images/clientes.png) |
+| **Produtos** | **Capa** |
+| ![Página Produtos](images/produtos.png) | ![Capa do Dashboard Executivo](images/capa.png) |
+
 ### Números de abertura (2014–2017)
 
 | Indicador | Valor | Leitura |
