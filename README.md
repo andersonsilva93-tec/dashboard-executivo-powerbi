@@ -15,6 +15,8 @@
 
 *Soluções industriais com análise de dados.*
 
+<img src="images/capa-animada.gif" width="100%" alt="Capa animada do Dashboard Executivo" />
+
 </div>
 
 ---
@@ -24,6 +26,8 @@
 O **Dashboard Executivo** é um relatório em **Power BI** (projeto PBIP: relatório PBIR + modelo semântico TMDL), construído do zero sobre o **Superstore Dataset** do Kaggle, com **9.994 registros de vendas de 2014 a 2017**. A capa segue a identidade visual aprovada do autor — fundo azul-marinho escuro, ciano como cor-mãe, amarelo de destaque, foto de perto, logomarca original e botão **INICIAR só na capa**, levando à Visão geral.
 
 A Visão geral mantém o layout executivo: sidebar (Visão geral, Vendas, Financeiro, Operações, Clientes, Produtos) com filtros, 4 KPIs, receita ao longo do tempo, participação por segmento, receita por categoria e top produtos.
+
+![Visão geral do Dashboard Executivo](images/visao-geral.png)
 
 ### Números de abertura (2014–2017)
 
@@ -140,7 +144,6 @@ PBIP não entra pelo menu Importar do Power BI Service (que aceita PBIX). Rotas:
 2. **Fabric Git / fabric-cicd** apontando para a pasta `powerbi/`.
 3. Para PBIX: abrir no Desktop → Salvar como `.pbix` → importar no Service.
 
-> Nota de publicação: as imagens binárias da capa/prévia (GIF/PNG) não trafegam pelo conector usado nesta publicação; a definição do relatório, o modelo, os dados e a documentação estão completos aqui. Ver `images/README.md`.
 
 ---
 
@@ -162,7 +165,7 @@ PBIP não entra pelo menu Importar do Power BI Service (que aceita PBIX). Rotas:
 
 ## 🚀 Roadmap
 
-- [ ] Publicar capturas/GIF da capa e da Visão geral em `images/`
+- [x] Publicar capturas/GIF da capa e da Visão geral em `images/`
 - [ ] Páginas internas de Vendas, Financeiro, Operações, Clientes e Produtos
 - [ ] Medidas DAX de inteligência de tempo sobre a série mensal completa
 

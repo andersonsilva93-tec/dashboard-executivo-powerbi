@@ -1,5 +1,5 @@
-# Imagens
+# Capturas do Dashboard Executivo
 
-Capturas do dashboard (capa animada e prévia da Visão geral) são arquivos binários (GIF/PNG) e não trafegam pelo conector usado nesta publicação — por isso esta pasta guarda, por enquanto, apenas este registro.
-
-Para ver o visual: abra `../powerbi/Dashboard_Executivo_Anderson.pbip` no Power BI Desktop (Capa com INICIAR → Visão geral executiva) ou o relatório publicado no Power BI Service.
+- `capa-animada.gif` — capa aprovada com luzes em movimento no mapa do Brasil, foto de perto, logomarca, LinkedIn e botão INICIAR.
+- `capa.png` — capa aprovada em imagem fixa.
+- `visao-geral.png` — captura da página Visão geral com KPIs, receita no tempo, participação por segmento, receita por categoria e top produtos.
